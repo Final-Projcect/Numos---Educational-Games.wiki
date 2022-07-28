@@ -8,7 +8,7 @@
 המשחק נוצר על ידי ליאורה פנחסוב במסגרת פרויקט הגמר באוניבריטת אריאל.<br/>
 ניתן לשחק בדמו של המשחק בקישורים הבאים:<br/>
 1920x1080: https://pikateam.itch.io/numosalphe    <br/>
-1280x720: https://pikateam.itch.io/numos
+1280x720: https://pikateam.itch.io/numos <br/>
 ניתן לשחק במשחק המלא בקישור: https://pickateam.itch.io/numosgame
 
 ## האתגר שלנו
